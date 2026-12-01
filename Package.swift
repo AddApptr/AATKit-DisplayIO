@@ -20,7 +20,7 @@ let package = Package(
     ],
     dependencies: [
         // Mark: Dependencies Begin
-        .package(url: "https://github.com/AddApptr/AATKit.git", exact: "3.19.0-beta1"),
+        .package(url: "https://github.com/AddApptr/AATKit.git", exact: "3.19.0"),
         // Mark: Dependencies End
     ],
     // Mark: Targets
@@ -38,13 +38,13 @@ let package = Package(
         // Mark: Binary Targets
         .binaryTarget(
             name: "AATDIOSDK",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/DIOSDK.zip",
-            checksum: "01ae72fe99442e7a5f1f3be3471672ad2bdcc80274cf28565c7c50394d7bb1d1"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/DIOSDK.zip",
+            checksum: "655845a8d5458c32d0a075e70fb742a5dabc1f7be80443a5a3660c2589cfc49a"
         ),
         .binaryTarget(
             name: "AATDisplayIOAdapter",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/AATDisplayIOAdapter.zip",
-            checksum: "a7907bd576669b538aacf57c7c574626436d8d83a4748d066fc28285dca5ae47"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/AATDisplayIOAdapter.zip",
+            checksum: "4313652e73ff1ac218bcfee57cfd39a1ecc87474f84d26e8af005245a79c46bf"
         ),
     ]
 )
